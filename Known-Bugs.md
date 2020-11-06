@@ -1,5 +1,3 @@
 * Quitting the client/server program by terminating in any other way than using /quit or /exit will not properly signal the Server.
 
-* Banning a Client (username or IP) will add the Client to the proper ban list, but the Client may not be disconnected (resulting in the ban taking effect once the Client leaves the server on their own accord).
-
-* 
+* When typing a string before hitting ENTER, if the Server sends a chat message back to the Client it will be written inside string you've typed, but hitting Enter will still broadcast what you really entered to the Server, not including what was "injected" into your typed string.
