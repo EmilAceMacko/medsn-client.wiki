@@ -1,7 +1,7 @@
 # First initial class diagram ("backlog")
 
-![](https://imgur.com/a/qF9hUWb)
+![First class diagram](https://i.imgur.com/Avx1rTH.png)
 
 # Final class diagram ("backlog")
 
-![](https://imgur.com/fGkFBvs)
+![Final class diagram](https://i.imgur.com/fGkFBvs.png)
